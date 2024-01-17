@@ -1,0 +1,3 @@
+sdl_image
+sdl_mixer
+sdl_ttf
