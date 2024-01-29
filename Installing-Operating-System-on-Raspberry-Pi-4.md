@@ -15,7 +15,7 @@ This version of SDL is compiled with X11 and Wayland graphics drivers and OSS, A
 
 `pi@raspberrypi:~ $ sudo apt list --installed | grep sdl2`  
 `WARNING: apt does not have a stable CLI interface. Use with caution in scripts.`  
-`libsdl2-2.0-0/stable,now 2.26.5+dfsg-1 arm64 [installed,automatic]`  
+**`libsdl2-2.0-0/stable,now 2.26.5+dfsg-1 arm64 [installed,automatic]`**  
 `libsdl2-image-2.0-0/stable,now 2.6.3+dfsg-1 arm64 [installed,automatic]`  
 `libsdl2-mixer-2.0-0/stable,now 2.6.2+dfsg-2 arm64 [installed,automatic]`  
 `libsdl2-ttf-2.0-0/stable,now 2.20.1+dfsg-2 arm64 [installed,automatic]`  
