@@ -12,3 +12,9 @@ Debian version: 12 (bookworm)
 `libsdl2-mixer-2.0-0/stable,now 2.6.2+dfsg-2 arm64 [installed,automatic]`  
 `libsdl2-ttf-2.0-0/stable,now 2.20.1+dfsg-2 arm64 [installed,automatic]`  
 
+### Which backend windowing manager to use
+* $ sudo raspi-config
+  * 6: Advanced Options -> A6: Wayland
+    * X11
+    * Wayland (default) 
+
