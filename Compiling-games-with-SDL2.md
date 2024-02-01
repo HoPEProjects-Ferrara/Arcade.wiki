@@ -54,6 +54,8 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `make `  
 `./Pong` 
 
+**? Program takes a seg fault ?**
+
 # Build and run "PacMan" program
 `cd ~/Documents/Arcade/src/PacMan`  
 `mkdir build`  
@@ -63,3 +65,5 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `cd ..`  
 `ln -s build/Pacman .`  
 `./PacMan` 
+
+![image](https://github.com/TheSaturdayThing/Arcade/assets/4332426/4e4fd197-0e6a-4d82-97da-7a62d14eb610)
