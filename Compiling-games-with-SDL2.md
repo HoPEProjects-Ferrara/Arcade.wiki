@@ -18,10 +18,10 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `libsdl2-ttf-2.0-0/stable,now 2.20.1+dfsg-2 arm64 [installed,automatic]`  
 
 # Install SDL2 development packages  
-`sudo apt-get install libsdl2-dev`  
-`sudo apt-get install libsdl2-image-dev`  
-`sudo apt-get install libsdl2-mixer-dev`  
-`sudo apt-get install libsdl2-ttf-dev`  
+`sudo apt-get -y install libsdl2-dev`  
+`sudo apt-get -y install libsdl2-image-dev`  
+`sudo apt-get -y install libsdl2-mixer-dev`  
+`sudo apt-get -y install libsdl2-ttf-dev`  
 
 # Clone Arcade git repository to system
 `cd ~/Documents`  
