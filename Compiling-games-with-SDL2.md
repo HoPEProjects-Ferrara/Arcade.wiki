@@ -1,0 +1,54 @@
+### WORK IN PROGRESS  
+
+These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Raspberry OS "**bookworm**" as the user "**pi**".  
+
+# Prepare system
+`sudo apt update`  
+`sudo apt full-upgrade`  
+`sudo apt install cmake`  
+
+# Check default SDL2 packages
+`sudo apt list --installed | grep sdl2`
+
+`WARNING: apt does not have a stable CLI interface. Use with caution in scripts.`
+
+`libsdl2-2.0-0/stable,now 2.26.5+dfsg-1 arm64 [installed,automatic]`  
+`libsdl2-image-2.0-0/stable,now 2.6.3+dfsg-1 arm64 [installed,automatic`  
+`libsdl2-mixer-2.0-0/stable,now 2.6.2+dfsg-2 arm64 [installed,automatic]`  
+`libsdl2-ttf-2.0-0/stable,now 2.20.1+dfsg-2 arm64 [installed,automatic]`  
+
+# Install SDL2 development packages  
+`sudo apt-get install libsdl2-dev`  
+`sudo apt-get install libsdl2-image-dev`  
+`sudo apt-get install libsdl2-mixer-dev`  
+`sudo apt-get install libsdl2-ttf-dev`  
+
+# Clone Arcade git repository to system
+`cd ~/Documents`  
+`git clone https://github.com/TheSaturdayThing/Arcade.git`
+
+# Build and run "Test" program
+`cd ~/Documents/Arcade/src/Test`  
+`mkdir build`  
+`cd build`  
+`cmake ..`  
+`make `  
+`./Test`  
+
+# Build and run "Pong" program
+`cd ~/Documents/Arcade/src/Pong`  
+`mkdir build`  
+`cd build`  
+`cmake ..`  
+`make `  
+`./Pong` 
+
+# Build and run "PacMan" program
+`cd ~/Documents/Arcade/src/PacMan`  
+`mkdir build`  
+`cd build`  
+`cmake ..`  
+`make `  
+`cd ..`  
+`ln -s build/Pacman .`  
+`./PacMan` 
