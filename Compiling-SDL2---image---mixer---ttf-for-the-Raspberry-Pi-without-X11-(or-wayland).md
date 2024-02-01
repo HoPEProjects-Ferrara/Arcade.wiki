@@ -8,6 +8,7 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 
 # Prepare directory
 `sudo apt update`  
+`sudo apt full-upgrade`  
 `sudo apt install cmake`  
 `cd ~/Documents`  
 `mkdir install_dir`  
