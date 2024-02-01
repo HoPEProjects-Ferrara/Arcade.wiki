@@ -3,7 +3,7 @@
 # Prepare system
 `sudo apt update`  
 `sudo apt full-upgrade`  
-`sudo apt install cmake`  
+`sudo apt -y install cmake`  
 
 # Check default SDL2 packages
 `sudo apt list --installed | grep sdl2`
