@@ -52,9 +52,11 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `cd build`  
 `cmake ..`  
 `make `  
+`cd ..`  
+`ln -s build/Pong .` 
 `./Pong` 
 
-**? Program takes a seg fault ?**
+![image](https://github.com/TheSaturdayThing/Arcade/assets/4332426/e54f442e-5a98-4a27-a467-1bdbb79dae41)
 
 # Build and run "PacMan" program
 `cd ~/Documents/Arcade/src/PacMan`  
