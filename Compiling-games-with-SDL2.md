@@ -1,6 +1,4 @@
-### WORK IN PROGRESS  
-
-These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Raspberry OS "**bookworm**" as the user "**pi**".  
+(These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Raspberry OS "**bookworm**" as the user "**pi**".) 
 
 # Prepare system
 `sudo apt update`  
@@ -18,10 +16,10 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `libsdl2-ttf-2.0-0/stable,now 2.20.1+dfsg-2 arm64 [installed,automatic]`  
 
 # Install SDL2 development packages  
-`sudo apt-get -y install libsdl2-dev`  
-`sudo apt-get -y install libsdl2-image-dev`  
-`sudo apt-get -y install libsdl2-mixer-dev`  
-`sudo apt-get -y install libsdl2-ttf-dev`  
+`sudo apt -y install libsdl2-dev`  
+`sudo apt -y install libsdl2-image-dev`  
+`sudo apt -y install libsdl2-mixer-dev`  
+`sudo apt -y install libsdl2-ttf-dev`  
 
 `$ sudo apt list --installed | grep sdl2-dev`
 
