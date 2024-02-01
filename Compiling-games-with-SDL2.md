@@ -44,6 +44,8 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `make `  
 `./Test`  
 
+![image](https://github.com/TheSaturdayThing/Arcade/assets/4332426/3d6c3723-ae0c-4cc4-85e7-0d70bd260d32)
+
 # Build and run "Pong" program
 `cd ~/Documents/Arcade/src/Pong`  
 `mkdir build`  
