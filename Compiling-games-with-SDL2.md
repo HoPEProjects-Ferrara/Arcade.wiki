@@ -53,7 +53,7 @@ These are the steps followed for a Raspberry Pi 4 with 2 GB of memory running Ra
 `cmake ..`  
 `make `  
 `cd ..`  
-`ln -s build/Pong .` 
+`ln -s build/Pong .`  
 `./Pong` 
 
 ![image](https://github.com/TheSaturdayThing/Arcade/assets/4332426/e54f442e-5a98-4a27-a467-1bdbb79dae41)
