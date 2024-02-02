@@ -12,7 +12,7 @@
 `SUPPORT_URL="https://www.debian.org/support"`  
 `BUG_REPORT_URL="https://bugs.debian.org/"`  
 
-`$ cat /etc/debian_version`  
+`cat /etc/debian_version`  
 `12.4`  
 
 `sudo apt update`  
@@ -35,7 +35,7 @@
 `sudo apt -y install libsdl2-mixer-dev`  
 `sudo apt -y install libsdl2-ttf-dev`  
 
-`$ sudo apt list --installed | grep sdl2-dev`
+`sudo apt list --installed | grep sdl2-dev`
 
 `WARNING: apt does not have a stable CLI interface. Use with caution in scripts.`  
 
