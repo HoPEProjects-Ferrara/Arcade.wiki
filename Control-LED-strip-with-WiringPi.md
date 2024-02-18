@@ -9,30 +9,16 @@ when calling `gpio -v`, like it did happen to me,\
 see here\
  `https://raspberrypi.stackexchange.com/questions/145031/wiringpi-giving-unable-to-determine-board-revision-from-proc-cpuinfo-error-af`
 
-Basically you have to follow these steps:
-`
-
-You can solve the "No "Hardware" line" - problem by editing the file ~/WiringPi/wiringPi/wiringPi.c
-
+Basically you have to follow these steps:\
+`You can solve the "No "Hardware" line" - problem by editing the file ~/WiringPi/wiringPi/wiringPi.c
 There is a procedure (original at line 747) : int piGpioLayout (void)
-
 Below that you have a line
-
 #ifdef DONT_CARE_ANYMORE
-
 Move this line UP just below the first call of piGpioLayoutOops().
-
 This should now look like this : ... ... if ((cpuFd = fopen ("/proc/cpuinfo", "r")) == NULL) piGpioLayoutOops ("Unable to open /proc/cpuinfo") ; #ifdef DONT_CARE_ANYMORE
-
 // Start by looking for the Architecture to make sure we're really running ... ...
-
 This prevents the check of the (no longer existing) 'hardware' line, but keeps the Revision check functional.
-
 Save the file and run the WiringPi build script again: cd ~/WiringPi ./build
-
 WiringPi should work now as usual.
-
-I tested it on a Raspberry Pi 4 without problems (so far), but it may lead to problems on older pis with different pinouts.
-
-`
+I tested it on a Raspberry Pi 4 without problems (so far), but it may lead to problems on older pis with different pinouts.`
 
