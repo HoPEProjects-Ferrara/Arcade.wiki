@@ -32,3 +32,5 @@ WiringPi should work now as usual.
 
 I tested it on a Raspberry Pi 4 without problems (so far), but it may lead to problems on older pis with different pinouts.
 
+![LedStrip1](https://github.com/TheSaturdayThing/Arcade/assets/81522854/2c8beb5e-e8c3-4d98-995e-a163ff7a1f32)
+![LedStrip2](https://github.com/TheSaturdayThing/Arcade/assets/81522854/4f17fcb0-47ac-4f7d-b5ee-736317d29d7e)
