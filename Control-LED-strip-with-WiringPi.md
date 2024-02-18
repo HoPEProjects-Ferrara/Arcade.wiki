@@ -10,13 +10,13 @@ see here\
  `https://raspberrypi.stackexchange.com/questions/145031/wiringpi-giving-unable-to-determine-board-revision-from-proc-cpuinfo-error-af`
 
 Basically you have to follow these steps:\
-`You can solve the "No "Hardware" line" - problem by editing the file ~/WiringPi/wiringPi/wiringPi.c \
+`You can solve the "No "Hardware" line" - problem by editing the file ~/WiringPi/wiringPi/wiringPi.c 
 
-There is a procedure (original at line 747) : int piGpioLayout (void) \
+There is a procedure (original at line 747) : int piGpioLayout (void) 
 
-Below that you have a line \
+Below that you have a line 
 
-#ifdef DONT_CARE_ANYMORE \
+#ifdef DONT_CARE_ANYMORE 
 
 Move this line UP just below the first call of piGpioLayoutOops().
 
