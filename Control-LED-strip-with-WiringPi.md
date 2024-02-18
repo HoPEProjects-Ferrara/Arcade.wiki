@@ -1,0 +1,1 @@
+Here how to control an LED strip with 4 pins (5v, r, g, b) with WiringPi (a c library compatible with c++).
