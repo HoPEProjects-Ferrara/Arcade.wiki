@@ -1,1 +1,2 @@
 Here how to control an LED strip with 4 pins (5v, r, g, b -> The led strip is a rgb 5050) with WiringPi (a c library for the raspberry pi compatible with c++).
+See here -> https://learn.sparkfun.com/tutorials/raspberry-gpio/c-wiringpi-setup
